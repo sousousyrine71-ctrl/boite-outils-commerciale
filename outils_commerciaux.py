@@ -7,7 +7,7 @@ def calculer_marge(prix_vente, cout_achat):
     taux_marge = (marge / cout_achat) * 100 if cout_achat != 0 else 0
     return marge, round(taux_marge, 2)
 
-def calculer_tva(montant_ht, taux_tva=19.0):
+def calculer_tva(montant_ht, taux_tva=13.0):
     """Calcule le montant de la TVA et le prix TTC (par défaut 19% en Tunisie)."""
     tva = montant_ht * (taux_tva / 100)
     ttc = montant_ht + tva
